@@ -27,6 +27,7 @@ SITES = [  # "Our Sites" cross-links (same list as healthandwellnessmaps.com)
  ("Cape Edge", "Pre-filled peptide pens and peptide education for licensed clinicians and practices.", "https://platinum00001.github.io/cape-edge/"),
  ("Tanorama Falmouth", "Tanning, spray tans, red light therapy, massage and facials at 365 Main St, Falmouth, MA.", "https://platinum00001.github.io/tanarama-falmouth/"),
  ("Recovery Milestones", "Celebrate sobriety anniversaries with rewards from local businesses.", "https://platinum00001.github.io/recovery-milestones/"),
+ ("Who Did You Help?", "Log a good deed, see how many people our neighbors have helped, and count a set of golf clubs given away.", "https://healthandwellnessmaps.com/who-did-you-help/"),
 ]
 
 NAV = [("drop-off.html", "Drop-off"), ("request.html", "Need clubs"), ("pickup.html", "Pickup"), ("about.html", "About")]
